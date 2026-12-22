@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.pharmacyadam1234_droid.twa",
+    "sha256_cert_fingerprints": ["40:EF:33:7D:98:AD:99:15:DE:88:A9:67:3A:C6:8C:79:82:54:C4:86:7A:C6:9E:1B:13:44:6D:FD:24:86:F8:8F"]
+  }
+}]
